@@ -1,0 +1,2956 @@
+[
+  {
+    "name": "WIHOLL Women's Casual Midi Summer Dress",
+    "slug": "wiholl-womens-casual-midi-summer-dress",
+    "brand": "WIHOLL",
+    "description": "WIHOLL Women's Casual Midi Summer Dress",
+    "features": [],
+    "category": "c1",
+    "subCategory": "s1",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "WIHOLL"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      }
+    ],
+    "source": {
+      "asin": "B0FQTGHC62",
+      "url": "https://www.amazon.com/dp/B0FQTGHC62",
+      "rating": 4,
+      "ratingCount": 3166
+    },
+    "subProducts": [
+      {
+        "sku": "B0FQTGHC62-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81DkGFH0d2L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71HRw6sm71L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81TlB8Q06BL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71Oudq33uOL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/714S6uRvz1L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Colorful Stripe",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/81DkGFH0d2L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 8,
+            "price": 14.99
+          },
+          {
+            "size": "Medium",
+            "qty": 11,
+            "price": 14.99
+          },
+          {
+            "size": "Large",
+            "qty": 14,
+            "price": 14.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 17,
+            "price": 16.19
+          },
+          {
+            "size": "XX-Large",
+            "qty": 20,
+            "price": 19.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FQTGHC62-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81ifkE51pBL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Grey Blue Stripe",
+          "color": "#9aa0a6",
+          "image": "https://m.media-amazon.com/images/I/81ifkE51pBL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 13,
+            "price": 26.99
+          },
+          {
+            "size": "Medium",
+            "qty": 16,
+            "price": 26.99
+          },
+          {
+            "size": "Large",
+            "qty": 19,
+            "price": 26.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 22,
+            "price": 26.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 25,
+            "price": 26.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FQTGHC62-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81J9PJIMWiL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Navy Ethnic Print",
+          "color": "#1f2a52",
+          "image": "https://m.media-amazon.com/images/I/81J9PJIMWiL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 18,
+            "price": 17.99
+          },
+          {
+            "size": "Medium",
+            "qty": 21,
+            "price": 19.99
+          },
+          {
+            "size": "Large",
+            "qty": 24,
+            "price": 17.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 27,
+            "price": 17.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 30,
+            "price": 17.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FQTGHC62-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81CruSOCotL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Pink Tropical Leaf",
+          "color": "#e8a0b4",
+          "image": "https://m.media-amazon.com/images/I/81CruSOCotL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 23,
+            "price": 24.29
+          },
+          {
+            "size": "Medium",
+            "qty": 26,
+            "price": 24.29
+          },
+          {
+            "size": "Large",
+            "qty": 29,
+            "price": 24.29
+          },
+          {
+            "size": "X-Large",
+            "qty": 32,
+            "price": 24.29
+          },
+          {
+            "size": "XX-Large",
+            "qty": 10,
+            "price": 24.29
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FQTGHC62-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81R9gI5PbIL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Brown Leaf Print",
+          "color": "#8a5a3b",
+          "image": "https://m.media-amazon.com/images/I/81R9gI5PbIL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 28,
+            "price": 26.98
+          },
+          {
+            "size": "Medium",
+            "qty": 31,
+            "price": 26.99
+          },
+          {
+            "size": "Large",
+            "qty": 9,
+            "price": 26.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 12,
+            "price": 26.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 15,
+            "price": 26.98
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "RUMIA Women's Wrap V-Neck A-Line Summer Sundress",
+    "slug": "rumia-womens-wrap-v-neck-a-line-summer-sundress",
+    "brand": "RUMIA",
+    "description": "RUMIA Women's Wrap V-Neck A-Line Summer Sundress",
+    "features": [],
+    "category": "c1",
+    "subCategory": "s1",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "RUMIA"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      }
+    ],
+    "source": {
+      "asin": "B0FYP48LFR",
+      "url": "https://www.amazon.com/dp/B0FYP48LFR",
+      "rating": 4.2,
+      "ratingCount": 2904
+    },
+    "subProducts": [
+      {
+        "sku": "B0FYP48LFR-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81b0xTuLgSL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81dsL4BlwzL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81bGD9BkjKL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81nk200I0yL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81EfdU4pfjL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Floral Blue 02",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/81b0xTuLgSL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 15,
+            "price": 14.99
+          },
+          {
+            "size": "Medium",
+            "qty": 18,
+            "price": 14.99
+          },
+          {
+            "size": "Large",
+            "qty": 21,
+            "price": 13.49
+          },
+          {
+            "size": "X-Large",
+            "qty": 24,
+            "price": 14.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 27,
+            "price": 14.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FYP48LFR-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/716LkJ3+y8L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Floral Blue Leopard",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/716LkJ3+y8L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 20,
+            "price": 14.99
+          },
+          {
+            "size": "Medium",
+            "qty": 23,
+            "price": 14.99
+          },
+          {
+            "size": "Large",
+            "qty": 26,
+            "price": 14.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 29,
+            "price": 14.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 32,
+            "price": 14.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FYP48LFR-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81hdlcqjtPL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Floral Blue 01",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/81hdlcqjtPL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "X-Small",
+            "qty": 25,
+            "price": 13.49
+          },
+          {
+            "size": "Small",
+            "qty": 28,
+            "price": 14.99
+          },
+          {
+            "size": "Medium",
+            "qty": 31,
+            "price": 14.99
+          },
+          {
+            "size": "Large",
+            "qty": 9,
+            "price": 14.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 12,
+            "price": 14.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 15,
+            "price": 13.49
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FYP48LFR-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71LVAQvMAFL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Plain Burgundy",
+          "color": "#6b2740",
+          "image": "https://m.media-amazon.com/images/I/71LVAQvMAFL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 30,
+            "price": 24.29
+          },
+          {
+            "size": "Medium",
+            "qty": 8,
+            "price": 24.29
+          },
+          {
+            "size": "Large",
+            "qty": 11,
+            "price": 24.29
+          },
+          {
+            "size": "X-Large",
+            "qty": 14,
+            "price": 24.29
+          },
+          {
+            "size": "XX-Large",
+            "qty": 17,
+            "price": 26.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FYP48LFR-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81VmKr7epdL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Floral Pink Blue",
+          "color": "#e8a0b4",
+          "image": "https://m.media-amazon.com/images/I/81VmKr7epdL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 10,
+            "price": 25.99
+          },
+          {
+            "size": "Medium",
+            "qty": 13,
+            "price": 25.99
+          },
+          {
+            "size": "Large",
+            "qty": 16,
+            "price": 25.99
+          },
+          {
+            "size": "X-Large",
+            "qty": 19,
+            "price": 25.99
+          },
+          {
+            "size": "XX-Large",
+            "qty": 22,
+            "price": 25.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Levi's Women's Original Trucker Jacket",
+    "slug": "levis-womens-original-trucker-jacket",
+    "brand": "Levi's",
+    "description": "The Levi's Women's Premium Original Trucker Jacket. An emblem of the pioneering spirit, the Trucker Jacket is a Levi’s original that’s made history. Our iconic, instantly recognizable jean jacket has been a symbol of individual self-expression for decades. It’s also a perfect in-between layer that looks just as good over a tee or under a coat.",
+    "features": [],
+    "category": "c1",
+    "subCategory": "s2",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Levi's"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      },
+      {
+        "name": "Sleeve Type",
+        "value": "Long Sleeve"
+      },
+      {
+        "name": "Coat Silhouette Type",
+        "value": "Anorak"
+      },
+      {
+        "name": "Seasons",
+        "value": "Spring/Summer"
+      },
+      {
+        "name": "Pattern",
+        "value": "Solid"
+      },
+      {
+        "name": "Fit Type",
+        "value": "Standard"
+      },
+      {
+        "name": "Closure Type",
+        "value": "Button"
+      },
+      {
+        "name": "Material",
+        "value": "Cotton Blend"
+      },
+      {
+        "name": "Apparel Fabric Stretch",
+        "value": "Medium Stretch"
+      }
+    ],
+    "source": {
+      "asin": "B0CPN3JCYQ",
+      "url": "https://www.amazon.com/dp/B0CPN3JCYQ",
+      "rating": 4.4,
+      "ratingCount": 166
+    },
+    "subProducts": [
+      {
+        "sku": "B0CPN3JCYQ-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61ODT3ymQpL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61MrLb2r7ML._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71k5vk1orqL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71hGh4z-4HL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/51iqFGfPqBL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "See Her Run",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/61ODT3ymQpL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "X-Small",
+            "qty": 22,
+            "price": 89.73
+          },
+          {
+            "size": "Small",
+            "qty": 25,
+            "price": 89.73
+          },
+          {
+            "size": "Medium",
+            "qty": 28,
+            "price": 89.73
+          },
+          {
+            "size": "Large",
+            "qty": 31,
+            "price": 89.73
+          },
+          {
+            "size": "X-Large",
+            "qty": 9,
+            "price": 89.73
+          }
+        ],
+        "discount": 22,
+        "sold": 0
+      },
+      {
+        "sku": "B0CPN3JCYQ-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/51f82+y-cHL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Let Me Shimmer",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/51f82+y-cHL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Small",
+            "qty": 27,
+            "price": 62.65
+          },
+          {
+            "size": "Medium",
+            "qty": 30,
+            "price": 62.65
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0CPN3JCYQ-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/51aZ2ifdZsL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black And Black",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/51aZ2ifdZsL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "X-Small",
+            "qty": 32,
+            "price": 89.73
+          },
+          {
+            "size": "Small",
+            "qty": 10,
+            "price": 89.73
+          },
+          {
+            "size": "Medium",
+            "qty": 13,
+            "price": 89.73
+          },
+          {
+            "size": "Large",
+            "qty": 16,
+            "price": 89.73
+          },
+          {
+            "size": "X-Large",
+            "qty": 19,
+            "price": 89.73
+          }
+        ],
+        "discount": 22,
+        "sold": 0
+      },
+      {
+        "sku": "B0CPN3JCYQ-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/51iO0GSmapL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Jeanie",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/51iO0GSmapL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "X-Small",
+            "qty": 12,
+            "price": 62.65
+          },
+          {
+            "size": "Small",
+            "qty": 15,
+            "price": 62.65
+          },
+          {
+            "size": "Medium",
+            "qty": 18,
+            "price": 62.65
+          },
+          {
+            "size": "Large",
+            "qty": 21,
+            "price": 62.65
+          },
+          {
+            "size": "X-Large",
+            "qty": 24,
+            "price": 62.65
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0CPN3JCYQ-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61JJYL2vdoL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Sweet Jane",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/61JJYL2vdoL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "Medium",
+            "qty": 17,
+            "price": 59.68
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Wrangler Authentics Women's Stretch Denim Jacket",
+    "slug": "wrangler-authentics-womens-stretch-denim-jacket",
+    "brand": "Wrangler Authentics",
+    "description": "Wrangler Authentics Women's Stretch Denim Jacket",
+    "features": [],
+    "category": "c1",
+    "subCategory": "s2",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Wrangler Authentics"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      }
+    ],
+    "source": {
+      "asin": "B012OV0QM4",
+      "url": "https://www.amazon.com/dp/B012OV0QM4",
+      "rating": 4.6,
+      "ratingCount": 24015
+    },
+    "subProducts": [
+      {
+        "sku": "B012OV0QM4-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/913sL+OvALL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/91lPlE6PzDL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/91zTbuvFT6L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71zRttwkK1L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/A1F3YUZCXOL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Blue",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/913sL+OvALL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "X-Small",
+            "qty": 29,
+            "price": 39.86
+          },
+          {
+            "size": "Large",
+            "qty": 10,
+            "price": 42.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Nike Women's Run Swift 3 Road Running Shoes",
+    "slug": "nike-womens-run-swift-3-road-running-shoes",
+    "brand": "Nike",
+    "description": "Nike Women's Run Swift 3 Road Running Shoes",
+    "features": [],
+    "category": "c2",
+    "subCategory": "s3",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Nike"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      }
+    ],
+    "source": {
+      "asin": "B0FN7MFC1Y",
+      "url": "https://www.amazon.com/dp/B0FN7MFC1Y",
+      "rating": 4.6,
+      "ratingCount": 2123
+    },
+    "subProducts": [
+      {
+        "sku": "B0FN7MFC1Y-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61bc12L3YwL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61cJKaoe4AL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71qyHMCv0DL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61AZX3wGXmL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61q1a3WNpyL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Summit White/Pink Glow",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/61bc12L3YwL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 11,
+            "price": 84.99
+          },
+          {
+            "size": "5.5",
+            "qty": 14,
+            "price": 84.99
+          },
+          {
+            "size": "6",
+            "qty": 17,
+            "price": 84.99
+          },
+          {
+            "size": "6.5",
+            "qty": 20,
+            "price": 84.99
+          },
+          {
+            "size": "7",
+            "qty": 23,
+            "price": 84.99
+          },
+          {
+            "size": "7.5",
+            "qty": 26,
+            "price": 84.99
+          },
+          {
+            "size": "8",
+            "qty": 29,
+            "price": 84.99
+          },
+          {
+            "size": "8.5",
+            "qty": 32,
+            "price": 84.99
+          },
+          {
+            "size": "9",
+            "qty": 10,
+            "price": 84.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FN7MFC1Y-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71zdtJMIeHL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black/Hyper Pink/White",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/71zdtJMIeHL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5.5",
+            "qty": 16,
+            "price": 84.99
+          },
+          {
+            "size": "6",
+            "qty": 19,
+            "price": 84.99
+          },
+          {
+            "size": "6.5",
+            "qty": 22,
+            "price": 84.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FN7MFC1Y-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61DbI02+OSL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Phantom/White/Tattoo/Sail",
+          "color": "#f3ead7",
+          "image": "https://m.media-amazon.com/images/I/61DbI02+OSL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 21,
+            "price": 84.99
+          },
+          {
+            "size": "5.5",
+            "qty": 24,
+            "price": 84.99
+          },
+          {
+            "size": "8",
+            "qty": 27,
+            "price": 84.99
+          },
+          {
+            "size": "11.5",
+            "qty": 30,
+            "price": 84.99
+          },
+          {
+            "size": "12",
+            "qty": 8,
+            "price": 84.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FN7MFC1Y-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71MTeoH5E7L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Hyper Pink/Black Laser Crimson",
+          "color": "#e8a0b4",
+          "image": "https://m.media-amazon.com/images/I/71MTeoH5E7L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 26,
+            "price": 84.99
+          },
+          {
+            "size": "5.5",
+            "qty": 29,
+            "price": 84.99
+          },
+          {
+            "size": "6",
+            "qty": 32,
+            "price": 84.99
+          },
+          {
+            "size": "6.5",
+            "qty": 10,
+            "price": 84.99
+          },
+          {
+            "size": "7",
+            "qty": 13,
+            "price": 84.99
+          },
+          {
+            "size": "7.5",
+            "qty": 16,
+            "price": 84.99
+          },
+          {
+            "size": "8",
+            "qty": 19,
+            "price": 84.99
+          },
+          {
+            "size": "8.5",
+            "qty": 22,
+            "price": 84.99
+          },
+          {
+            "size": "9",
+            "qty": 25,
+            "price": 84.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0FN7MFC1Y-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61-mwVjbSJL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Sail/Black/Bright Violet/Racer Blue",
+          "color": "#f3ead7",
+          "image": "https://m.media-amazon.com/images/I/61-mwVjbSJL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 31,
+            "price": 84.99
+          },
+          {
+            "size": "5.5",
+            "qty": 9,
+            "price": 84.99
+          },
+          {
+            "size": "6",
+            "qty": 12,
+            "price": 84.99
+          },
+          {
+            "size": "6.5",
+            "qty": 15,
+            "price": 84.99
+          },
+          {
+            "size": "7",
+            "qty": 18,
+            "price": 84.99
+          },
+          {
+            "size": "7.5",
+            "qty": 21,
+            "price": 84.99
+          },
+          {
+            "size": "8",
+            "qty": 24,
+            "price": 84.99
+          },
+          {
+            "size": "12",
+            "qty": 27,
+            "price": 84.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "New Balance Women's Fresh Foam 680 v9 Running Shoe",
+    "slug": "new-balance-womens-fresh-foam-680-v9-running-shoe",
+    "brand": "New Balance",
+    "description": "The New Balance Women's Fresh Foam 680v9 is a versatile daily running shoe that delivers a plush, lightweight ride for every workout. The Fresh Foam midsole provides soft, responsive cushioning that absorbs impact and supports your stride from start to finish, making every run feel comfortable. A premium molded engineered mesh upper promotes excellent airflow, keeping your feet cool and dry whether you are running outdoors or training at the gym. The lightweight textile construction moves with your foot for a natural, flexible feel that does not weigh you down. The integrated rubber outsole provides dependable grip on roads, sidewalks, and gym floors. You can transition from pavement to treadmill with confidence, knowing the outsole delivers reliable traction on a variety of surfaces.",
+    "features": [],
+    "category": "c2",
+    "subCategory": "s3",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "New Balance"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      },
+      {
+        "name": "Heel Type",
+        "value": "No Heel"
+      },
+      {
+        "name": "Pattern",
+        "value": "Solid"
+      },
+      {
+        "name": "Seasons",
+        "value": "Spring/Summer"
+      },
+      {
+        "name": "Special Features",
+        "value": "Cushioned"
+      },
+      {
+        "name": "Closure Type",
+        "value": "Lace-Up"
+      },
+      {
+        "name": "Sport Type",
+        "value": "Running"
+      },
+      {
+        "name": "Shoe Type",
+        "value": "Athletic Shoe"
+      },
+      {
+        "name": "Insole Cushioning",
+        "value": "Foam"
+      }
+    ],
+    "source": {
+      "asin": "B0F4LLKN58",
+      "url": "https://www.amazon.com/dp/B0F4LLKN58",
+      "rating": 4.5,
+      "ratingCount": 1051
+    },
+    "subProducts": [
+      {
+        "sku": "B0F4LLKN58-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61JnH4DAxTL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61Akv8WS+FL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61C5mx-s+2L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/610w53EwvaL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61WuOXB1TAL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81sotasiLqL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "White/Grey Matter",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/61JnH4DAxTL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 18,
+            "price": 84.99
+          },
+          {
+            "size": "5.5",
+            "qty": 21,
+            "price": 84.99
+          },
+          {
+            "size": "6",
+            "qty": 24,
+            "price": 84.99
+          },
+          {
+            "size": "6.5",
+            "qty": 27,
+            "price": 84.99
+          },
+          {
+            "size": "7",
+            "qty": 30,
+            "price": 84.99
+          },
+          {
+            "size": "7.5",
+            "qty": 8,
+            "price": 84.99
+          },
+          {
+            "size": "8",
+            "qty": 11,
+            "price": 84.99
+          },
+          {
+            "size": "8.5",
+            "qty": 14,
+            "price": 84.99
+          },
+          {
+            "size": "9",
+            "qty": 17,
+            "price": 84.99
+          }
+        ],
+        "discount": 30,
+        "sold": 0
+      },
+      {
+        "sku": "B0F4LLKN58-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71WFeh8NMWL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Coastal Drift/Icy Breeze",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/71WFeh8NMWL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "8.5",
+            "qty": 24,
+            "price": 74.95
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0F4LLKN58-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71X54orkYbL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Quartz Grey/Oxygen",
+          "color": "#9aa0a6",
+          "image": "https://m.media-amazon.com/images/I/71X54orkYbL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 8,
+            "price": 74.95
+          },
+          {
+            "size": "5.5",
+            "qty": 11,
+            "price": 74.95
+          },
+          {
+            "size": "6",
+            "qty": 14,
+            "price": 74.95
+          },
+          {
+            "size": "6.5",
+            "qty": 17,
+            "price": 74.95
+          },
+          {
+            "size": "7",
+            "qty": 20,
+            "price": 74.95
+          },
+          {
+            "size": "7.5",
+            "qty": 23,
+            "price": 74.95
+          },
+          {
+            "size": "8",
+            "qty": 26,
+            "price": 74.95
+          },
+          {
+            "size": "8.5",
+            "qty": 29,
+            "price": 74.95
+          },
+          {
+            "size": "9",
+            "qty": 32,
+            "price": 74.95
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0F4LLKN58-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/51bihZ6PlpL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Sea Salt/Altitude Metallic",
+          "color": "#f3ead7",
+          "image": "https://m.media-amazon.com/images/I/51bihZ6PlpL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "5",
+            "qty": 13,
+            "price": 84.99
+          },
+          {
+            "size": "5.5",
+            "qty": 16,
+            "price": 84.99
+          },
+          {
+            "size": "6",
+            "qty": 19,
+            "price": 84.99
+          },
+          {
+            "size": "6.5",
+            "qty": 22,
+            "price": 84.99
+          },
+          {
+            "size": "7",
+            "qty": 25,
+            "price": 84.99
+          },
+          {
+            "size": "7.5",
+            "qty": 28,
+            "price": 84.99
+          },
+          {
+            "size": "8",
+            "qty": 31,
+            "price": 84.99
+          },
+          {
+            "size": "8.5",
+            "qty": 9,
+            "price": 84.99
+          },
+          {
+            "size": "9",
+            "qty": 12,
+            "price": 84.99
+          }
+        ],
+        "discount": 30,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Under Armour Women's Charged Assert 9 Running Shoe",
+    "slug": "under-armour-womens-charged-assert-9-running-shoe",
+    "brand": "Under Armour",
+    "description": "Engineered mesh upper is extremely lightweight & breathable, with strategic support where you need it. Foam padding placed around your ankle collar & under the tongue for an incredibly comfortable fit & feel. Comfort sockliner molds to your foot with padding in the heel for ultimate cushioning at heel-strike. Charged Cushioning® midsole uses compression molded foam for ultimate responsiveness & durability. Tire inspired outsole pattern provides ultimate flex & superior traction.",
+    "features": [],
+    "category": "c2",
+    "subCategory": "s3",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Under Armour"
+      },
+      {
+        "name": "Gender",
+        "value": "Women"
+      }
+    ],
+    "source": {
+      "asin": "B087TPT9QT",
+      "url": "https://www.amazon.com/dp/B087TPT9QT",
+      "rating": 4.5,
+      "ratingCount": 24921
+    },
+    "subProducts": [
+      {
+        "sku": "B087TPT9QT-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/4174P8IP7tL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71tR-4q1XxL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/51NiZ+idWEL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/51HKrU-0ZZL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/51M-T2o7R2L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61RB8WaAg8L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61m-PdEic6L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/4174P8IP7tL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "6",
+            "qty": 25,
+            "price": 39.99
+          },
+          {
+            "size": "6.5",
+            "qty": 28,
+            "price": 39.99
+          },
+          {
+            "size": "7",
+            "qty": 31,
+            "price": 39.99
+          },
+          {
+            "size": "7.5",
+            "qty": 9,
+            "price": 39.99
+          },
+          {
+            "size": "8",
+            "qty": 12,
+            "price": 39.99
+          },
+          {
+            "size": "8.5",
+            "qty": 15,
+            "price": 39.99
+          },
+          {
+            "size": "9",
+            "qty": 18,
+            "price": 39.99
+          },
+          {
+            "size": "9.5",
+            "qty": 21,
+            "price": 39.99
+          },
+          {
+            "size": "10",
+            "qty": 24,
+            "price": 39.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B087TPT9QT-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/51PgLKADR9L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black/White",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/51PgLKADR9L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "6",
+            "qty": 15,
+            "price": 44.95
+          },
+          {
+            "size": "6.5",
+            "qty": 18,
+            "price": 44.99
+          },
+          {
+            "size": "7",
+            "qty": 21,
+            "price": 44.99
+          },
+          {
+            "size": "7.5",
+            "qty": 24,
+            "price": 44.99
+          },
+          {
+            "size": "8",
+            "qty": 27,
+            "price": 44.99
+          },
+          {
+            "size": "8.5",
+            "qty": 30,
+            "price": 44.99
+          },
+          {
+            "size": "9",
+            "qty": 8,
+            "price": 44.99
+          },
+          {
+            "size": "9.5",
+            "qty": 11,
+            "price": 44.99
+          },
+          {
+            "size": "10",
+            "qty": 14,
+            "price": 44.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Bruno Marc Men's Classic Chelsea Ankle Dress Boots",
+    "slug": "bruno-marc-mens-classic-chelsea-ankle-dress-boots",
+    "brand": "Bruno Marc",
+    "description": "Bruno Marc Men's Classic Chelsea Ankle Dress Boots",
+    "features": [],
+    "category": "c2",
+    "subCategory": null,
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Bruno Marc"
+      },
+      {
+        "name": "Gender",
+        "value": "Men"
+      },
+      {
+        "name": "Boot Form Type",
+        "value": "Chelsea"
+      },
+      {
+        "name": "Heel Type",
+        "value": "Heeled"
+      },
+      {
+        "name": "Seasons",
+        "value": "All"
+      },
+      {
+        "name": "Pattern",
+        "value": "Solid"
+      },
+      {
+        "name": "Material",
+        "value": "Polyurethane (PU)"
+      },
+      {
+        "name": "Sole Material",
+        "value": "Ethylene Vinyl Acetate"
+      },
+      {
+        "name": "Closure Type",
+        "value": "Pull-On"
+      }
+    ],
+    "source": {
+      "asin": "B0CDGTXW6Y",
+      "url": "https://www.amazon.com/dp/B0CDGTXW6Y",
+      "rating": 4.5,
+      "ratingCount": 16649
+    },
+    "subProducts": [
+      {
+        "sku": "B0CDGTXW6Y-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71gHHJV+6DL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61UUmCHwSBL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/51Zude1aHiL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71h627F0GZL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/711VKpH-y1L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71Bg6vl4TOL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61ytfr4DlIL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/71gHHJV+6DL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "6.5",
+            "qty": 32,
+            "price": 55.83
+          },
+          {
+            "size": "7",
+            "qty": 10,
+            "price": 55.83
+          },
+          {
+            "size": "7.5",
+            "qty": 13,
+            "price": 55.83
+          },
+          {
+            "size": "8",
+            "qty": 16,
+            "price": 55.83
+          },
+          {
+            "size": "8.5",
+            "qty": 19,
+            "price": 55.83
+          },
+          {
+            "size": "9",
+            "qty": 22,
+            "price": 55.83
+          },
+          {
+            "size": "9.5",
+            "qty": 25,
+            "price": 55.83
+          },
+          {
+            "size": "10",
+            "qty": 28,
+            "price": 55.83
+          },
+          {
+            "size": "10.5",
+            "qty": 31,
+            "price": 55.83
+          }
+        ],
+        "discount": 23,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "CeraVe Moisturizing Cream for Dry Skin",
+    "slug": "cerave-moisturizing-cream-for-dry-skin-19-oz",
+    "brand": "CeraVe",
+    "description": "Developed with dermatologists, CeraVe Moisturizing Cream has a unique formula that provides 24-hour hydration and helps restore the protective skin barrier with three essential ceramides (1,3,6-II) and hyaluronic acid. This rich, non-greasy, fast-absorbing formula is ideal for sensitive skin on both the face and body Featuring our patented MVE Technology to release a steady stream of moisturizing ingredients throughout the day and night.•Non-comedogenic•Fragrance-free•Oil-free•Hypoallergenic•Gentle, non-irritating formula•Suitable for sensitive skinKey Ingredients:•MVE Technology: This patented delivery system continually releases moisturizing ingredients for 24-hour hydration•Ceramides: Essential for healthy skin, ceramides help restore and maintain the skin’s natural barrier•Hyaluronic Acid: This ingredient attracts hydration to the skin’s surface and helps the skin retain moisture",
+    "features": [
+      "[ HYALURONIC ACID MOISTURIZER ] With hyaluronic acid, ceramides and MVE technology for 24 hour hydration. Rich, velvety texture that leaves skin feeling smooth, it is absorbed quickly for softened skin without greasy, sticky, feel.",
+      "[ MOISTURIZER FOR DRY SKIN ] A deficiency of ceramides in skin can often be associated with dry skin, which can feel itchy and look flaky. CeraVe Moisturizing Cream is formulated with three essential ceramides & hyaluronic acid.",
+      "[ GENTLE DAILY MOISTURIZER ] For face and body or can be used as a hand cream for dry skin relief. Holds National Eczema Association (NEA) Seal of Acceptance. Fragrance free, paraben free, allergy-tested, and non-comedogenic.",
+      "[ 3 ESSENTIAL CERAMIDES ] Ceramides are found naturally in the skin and make up 50% of the lipids in the skin barrier. All CeraVe products are formulated with three essential ceramides (1, 3, 6-II) to help maintain the skin’s natural barrier.",
+      "[ DEVELOPED WITH DERMATOLOGISTS ] CeraVe Skincare is developed with dermatologists and has products suitable for dry skin, sensitive skin, oily skin, acne-prone, and more."
+    ],
+    "category": "c3",
+    "subCategory": "s4",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "CeraVe"
+      },
+      {
+        "name": "Skin Type",
+        "value": "All, Dry, Sensitive"
+      },
+      {
+        "name": "Item Volume",
+        "value": "19 fluid ounces"
+      },
+      {
+        "name": "Active Ingredients",
+        "value": "Hyaluronic Acid"
+      },
+      {
+        "name": "Special Ingredients",
+        "value": "Ceramides, Hyaluronic Acid"
+      },
+      {
+        "name": "Material Type Free",
+        "value": "Oil Free, Paraben Free"
+      },
+      {
+        "name": "Material Features",
+        "value": "Fragrance Free, Hypoallergenic, Non Comedogenic"
+      },
+      {
+        "name": "Scent Name",
+        "value": "Fragrance Free"
+      },
+      {
+        "name": "Special Feature",
+        "value": "Fragrance-Free, Non-Comedogenic"
+      }
+    ],
+    "source": {
+      "asin": "B00TTD9BRC",
+      "url": "https://www.amazon.com/dp/B00TTD9BRC",
+      "rating": 4.7,
+      "ratingCount": 150759
+    },
+    "subProducts": [
+      {
+        "sku": "B00TTD9BRC-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61EidjXUBrL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61-Ut3jOyyL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81OKkm80QHL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81IX07B3B4L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/714zXlXA-WL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71SLZoXRLcL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81EGnq799UL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Default",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/61EidjXUBrL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "8 Ounce",
+            "qty": 14,
+            "price": 13.52
+          },
+          {
+            "size": "12 Fl Oz",
+            "qty": 17,
+            "price": 17.99
+          },
+          {
+            "size": "16 Ounce",
+            "qty": 20,
+            "price": 17.99
+          },
+          {
+            "size": "19 Ounce",
+            "qty": 23,
+            "price": 18.96
+          },
+          {
+            "size": "16 Ounce (Pack of 6)",
+            "qty": 26,
+            "price": 107.94
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "The Ordinary Natural Moisturizing Factors + Hyaluronic Acid",
+    "slug": "the-ordinary-natural-moisturizing-factors-hyaluronic-acid",
+    "brand": "The Ordinary",
+    "description": "The Ordinary Natural Moisturizing Factors + Hyaluronic Acid",
+    "features": [
+      "NON-GREASY MOISTURIZER: This lightweight formula keeps the outer layer of your skin protected and hydrated without feeling greasy.",
+      "SUPPORTS HYDRATION BARRIER: Natural Moisturizing Factors + HA works with your skin to enhance its natural hydration barrier. Accepted by the National Eczema Association.",
+      "SKIN IDENTICAL INGREDIENTS: Formulated with amino acids, fatty acids, ceramides, urea, and hyaluronic acid to hydrate and protect the skin.",
+      "IMMEDIATE & LONG-LASTING RESULTS: Provides both immediate hydration and long-term improvements to the skin barrier with regular use.",
+      "APPLICATION INSTRUCTIONS: Apply as needed to the face as the final step in your skincare routine. Patch test before use and avoid applying on broken skin."
+    ],
+    "category": "c3",
+    "subCategory": "s4",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "The Ordinary"
+      },
+      {
+        "name": "Skin Type",
+        "value": "All"
+      },
+      {
+        "name": "Item Volume",
+        "value": "100 ml"
+      },
+      {
+        "name": "Active Ingredients",
+        "value": "Hyaluronic Acid"
+      },
+      {
+        "name": "Special Ingredients",
+        "value": "Arginine, Lactic Acid, Minerals, Sodium Hyaluronate, Sodium PCA"
+      },
+      {
+        "name": "Material Type Free",
+        "value": "Alcohol Free, Oil Free, Silicone Free"
+      },
+      {
+        "name": "Material Features",
+        "value": "Cruelty Free, Fragrance Free, Gluten Free, Vegan"
+      },
+      {
+        "name": "Scent Name",
+        "value": "Unscented"
+      },
+      {
+        "name": "Special Feature",
+        "value": "Standard Size"
+      }
+    ],
+    "source": {
+      "asin": "B07N74F8NP",
+      "url": "https://www.amazon.com/dp/B07N74F8NP",
+      "rating": 4.6,
+      "ratingCount": 28483
+    },
+    "subProducts": [
+      {
+        "sku": "B07N74F8NP-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61JEwe3lOXL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/7107MTfLr2L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/8135XAhZ1QL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81WKQb0ULmL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71wM3YN9ncL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Default",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/61JEwe3lOXL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "1 Fl Oz",
+            "qty": 21,
+            "price": 6.7
+          },
+          {
+            "size": "3.4 Fl Oz",
+            "qty": 24,
+            "price": 12.5
+          },
+          {
+            "size": "1 Fl Oz (Pack of 2)",
+            "qty": 27,
+            "price": 13.4
+          },
+          {
+            "size": "3.4 Fl Oz (Pack of 2)",
+            "qty": 30,
+            "price": 22.84
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "medicube Hyaluronic Acid Jelly Cream",
+    "slug": "medicube-hyaluronic-acid-jelly-cream",
+    "brand": "medicube",
+    "description": "medicube Hyaluronic Acid Jelly Cream",
+    "features": [
+      "[Up to 120 Hours of Deep Hydration] Powered by 10 types of Hyaluronic Acid to deliver lasting hydration and visibly plump skin.",
+      "[Recharge and Lock in Moisture] Ceramide and Multi Peptides that support the skin's natural barrier and lock in moisture.",
+      "[Lightweight Yet Rich Jelly Texture] Rich jelly texture that absorbs quickly, leaving skin soft and smooth—without a greasy or sticky finish.",
+      "[Mild yet Powerful Formula] Formulated with 5 Ceramides, Hyaluronic Acid, and multi-Peptides, this gentle yet effective cream supports the skin barrier while leaving skin plump and glowing.",
+      "[Cooling & Soothing Effect] Clinically tested to reduce skin temperature by up to 40°F and help calm redness caused by heat.",
+      "[Patch Test Recommended] Apply a small amount of the product behind your ear to check for any allergic reactions before using it on your face. Proceed to using on the face if no irritation occurs in 24 hours. Consult with your doctor immediately if irritation occurs."
+    ],
+    "category": "c3",
+    "subCategory": "s4",
+    "details": [
+      {
+        "name": "Brand",
+        "value": "medicube"
+      }
+    ],
+    "source": {
+      "asin": "B0FPQ3Z16S",
+      "url": "https://www.amazon.com/dp/B0FPQ3Z16S",
+      "rating": 4.5,
+      "ratingCount": 48089
+    },
+    "subProducts": [
+      {
+        "sku": "B0FPQ3Z16S-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71PFWtXcySL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71wuu+prR5L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71xUFm5VWhL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71dSzJKmiSL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71mt8bI907L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71VRf3BkCDL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71uYya0kNZL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Default",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/71PFWtXcySL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "1.69 Fl Oz",
+            "qty": 28,
+            "price": 14.9
+          },
+          {
+            "size": "1.69 Fl Oz (Pack of 2)",
+            "qty": 31,
+            "price": 26.82
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "REVLON Super Lustrous Lipstick Gift Set, 5-Piece",
+    "slug": "revlon-super-lustrous-lipstick-gift-set-5-piece",
+    "brand": "Revlon",
+    "description": "Power to the fearless. This lipstick is a cult classic for a reason. Formulated with 80% conditioning ingredients, it glides on smoothly and visibly minimizes lines while giving lips a soft, fuller appearance. Made with microfine pigments for lipstick shades that are rich with color, lightweight in feel, and truly addictive to wear.",
+    "features": [
+      "5 ICONIC SHADES: Kit includes 755 Bare It All, 477 Black Cherry, 535 Rum Raisin, 805 Candied Rose, and 810 Uncut Ruby",
+      "LUSCIOUS COMFORT: Formulated with 80% conditioning ingredients",
+      "LUXURIOUS COLOR: Made with microfine pigments for lipstick shades that are rich with color yet lightweight in feel",
+      "SOFT, FULLER-LOOKING LIPS: Glides on smoothly to visibly minimize lines for soft, fuller-looking lips"
+    ],
+    "category": "c3",
+    "subCategory": null,
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Revlon"
+      },
+      {
+        "name": "Special Ingredients",
+        "value": "Microfine Pigments, Conditioning Ingredients"
+      },
+      {
+        "name": "Skin Tone",
+        "value": "All"
+      },
+      {
+        "name": "Coverage",
+        "value": "Full"
+      },
+      {
+        "name": "Skin Type",
+        "value": "All"
+      },
+      {
+        "name": "Target Audience",
+        "value": "Women"
+      },
+      {
+        "name": "Finish Type",
+        "value": "Cream"
+      }
+    ],
+    "source": {
+      "asin": "B0DXR91V77",
+      "url": "https://www.amazon.com/dp/B0DXR91V77",
+      "rating": 4.6,
+      "ratingCount": 42511
+    },
+    "subProducts": [
+      {
+        "sku": "B0DXR91V77-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/714mi3fsQXL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81XFNEAwPLL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81jRX0YxkcL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81V4OSHvJUL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71yKaC1XAzL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/91MW2Bu7MvL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/91HiM+aIycL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Default",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/714mi3fsQXL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "0.15 Ounce (Pack of 5)",
+            "qty": 10,
+            "price": 34.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Nike Kids' Classics Elemental Backpack (20L)",
+    "slug": "nike-kids-classics-elemental-backpack-20l",
+    "brand": "Nike",
+    "description": "Nike Kids' Classics Elemental Backpack (20L)",
+    "features": [],
+    "category": "c4",
+    "subCategory": null,
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Nike"
+      },
+      {
+        "name": "Gender",
+        "value": "Kids"
+      }
+    ],
+    "source": {
+      "asin": "B0DTV1RV7B",
+      "url": "https://www.amazon.com/dp/B0DTV1RV7B",
+      "rating": 4.6,
+      "ratingCount": 721
+    },
+    "subProducts": [
+      {
+        "sku": "B0DTV1RV7B-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81-h1qM16XL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81+jj4hPp7L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81i6kUlnqfL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81NCah3Y+qL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black/Orange/White",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/81-h1qM16XL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 17,
+            "price": 39.1
+          }
+        ],
+        "discount": 8,
+        "sold": 0
+      },
+      {
+        "sku": "B0DTV1RV7B-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71PgkIQPDaL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Mystic Dates/Metallic Gold",
+          "color": "#6b2740",
+          "image": "https://m.media-amazon.com/images/I/71PgkIQPDaL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 22,
+            "price": 39.1
+          }
+        ],
+        "discount": 8,
+        "sold": 0
+      },
+      {
+        "sku": "B0DTV1RV7B-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81OYfr1Qj9L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Old Royal/Orange/White",
+          "color": "#2f55b5",
+          "image": "https://m.media-amazon.com/images/I/81OYfr1Qj9L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 27,
+            "price": 39.1
+          }
+        ],
+        "discount": 8,
+        "sold": 0
+      },
+      {
+        "sku": "B0DTV1RV7B-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71qHklBl8dL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Pink Foam/Orange/White",
+          "color": "#e8a0b4",
+          "image": "https://m.media-amazon.com/images/I/71qHklBl8dL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 32,
+            "price": 39.1
+          }
+        ],
+        "discount": 8,
+        "sold": 0
+      },
+      {
+        "sku": "B0DTV1RV7B-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71rMuUOWeEL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black/Iridescent",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/71rMuUOWeEL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 12,
+            "price": 39.1
+          }
+        ],
+        "discount": 8,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "adidas Creator School Backpack 21L",
+    "slug": "adidas-creator-school-backpack-21l",
+    "brand": "adidas",
+    "description": "Stay organized on the go with this adidas backpack for school. Built for kids and youth, boys and girls, heading to elementary and middle school, after-school activities, day care and weekend sports. The 21L adidas Young BTS Creator 2 Backpack features three zip pockets to keep books, notebooks and school supplies secure, plus side pockets that each fit up to a 32 oz water bottle. Padded shoulder straps ensure all-day comfort whether kids are carrying it to class, the gym or practice. A wipeable lining wipes down with a damp cloth and mild soap so spilled juice, leaky lunches or melted snacks clean up fast. Built from durable polyester. Measures 14 x 9 x 19 inches (L x W x H). Backed by the adidas Lifetime Warranty against material and workmanship defects for 5 years, the typical life of a well-used bag.",
+    "features": [
+      "RIGHT-SIZED FOR YOUNG STUDENTS: A spacious main compartment with three zip pockets keeps books, notebooks, folders and school supplies secure. Built for kids and youth heading to elementary and middle school, after-school activities, day care and weekend sports. Padded shoulder straps ensure all-day comfort even on heavy textbook days.",
+      "AGE-RIGHT FIT FOR YOUNGER KIDS: Scaled-down proportions sit comfortably on smaller backs for kids ages 6 to 12 — a right-sized pack that is not too big for younger students just starting elementary and middle school. Padded, lightweight and easy for little ones to carry on their own.",
+      "PADDED COMFORT FIT: Padded shoulder straps ease all-day school carry whether kids are carrying it to class, the gym, after-school practice, the weekend lesson, the bus or the morning commute. Built for the morning bus, recess, after-school programs, weekend sports practice and trips to the library across the elementary and middle school years.",
+      "HOLDS YOUR HYDRATION: Two side mesh water bottle pockets each fit up to a 32 oz bottle — built for school days, soccer practice, day camp, weekend playdates, family outings and youth sport practice. Easy reach without opening the main compartment keeps kids hydrated through long active days through the school year.",
+      "This product is not intended for children 12 years and under."
+    ],
+    "category": "c4",
+    "subCategory": null,
+    "details": [
+      {
+        "name": "Brand",
+        "value": "adidas"
+      },
+      {
+        "name": "Gender",
+        "value": "Kids"
+      },
+      {
+        "name": "Apparel Closure Type",
+        "value": "Zipper"
+      },
+      {
+        "name": "Material",
+        "value": "Polyester"
+      },
+      {
+        "name": "Storage Volume",
+        "value": "1281 cubic inches"
+      },
+      {
+        "name": "Subject Character",
+        "value": "Sports"
+      },
+      {
+        "name": "Sport Type",
+        "value": "Lifestyle"
+      },
+      {
+        "name": "Theme",
+        "value": "Sports"
+      },
+      {
+        "name": "Pattern",
+        "value": "Logo"
+      },
+      {
+        "name": "School Type",
+        "value": "High School"
+      }
+    ],
+    "source": {
+      "asin": "B08JW8X9HP",
+      "url": "https://www.amazon.com/dp/B08JW8X9HP",
+      "rating": 4.7,
+      "ratingCount": 8037
+    },
+    "subProducts": [
+      {
+        "sku": "B08JW8X9HP-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81ylW-Qg6BL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81MEJitVjcL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81zWOrbF3QL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71cI1ETzbXL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/91Qn0akp4KL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/91MgwPVawLL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71UPMB5E6mL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black/White",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/81ylW-Qg6BL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 24,
+            "price": 45
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B08JW8X9HP-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81+6vjBZj7L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Icon Brand Love Black/Bright Royal Blue",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/81+6vjBZj7L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 29,
+            "price": 59.95
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B08JW8X9HP-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81xnta--e-L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Adi Multi Collage Light Purple/Onix Grey/White",
+          "color": "#8e5aa8",
+          "image": "https://m.media-amazon.com/images/I/81xnta--e-L._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 9,
+            "price": 40.32
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B08JW8X9HP-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81r8N0EPwQL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Essential Camo Grey/Lucid Lime Green/Onix Grey",
+          "color": "#9aa0a6",
+          "image": "https://m.media-amazon.com/images/I/81r8N0EPwQL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 14,
+            "price": 43
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B08JW8X9HP-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/81tNvAte4TL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Gradient Flash Aqua/Onix Grey/White",
+          "color": "#4f79b0",
+          "image": "https://m.media-amazon.com/images/I/81tNvAte4TL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "One Size",
+            "qty": 19,
+            "price": 39.92
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Slurinx Kids Retro Graphic T-Shirt, 2-7 Years",
+    "slug": "slurinx-kids-retro-graphic-t-shirt-2-7-years",
+    "brand": "Slurinx",
+    "description": "Slurinx Kids Retro Graphic T-Shirt, 2-7 Years",
+    "features": [],
+    "category": "c4",
+    "subCategory": null,
+    "details": [
+      {
+        "name": "Brand",
+        "value": "Slurinx"
+      },
+      {
+        "name": "Gender",
+        "value": "Kids"
+      },
+      {
+        "name": "Fit Type",
+        "value": "Regular Fit"
+      },
+      {
+        "name": "Sleeve Type",
+        "value": "Short Sleeve"
+      },
+      {
+        "name": "Pattern",
+        "value": "Insects"
+      },
+      {
+        "name": "Seasons",
+        "value": "All"
+      },
+      {
+        "name": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "name": "Fabric Stretchability",
+        "value": "Stretchable"
+      },
+      {
+        "name": "Apparel Fabric Stretch",
+        "value": "Medium Stretch"
+      }
+    ],
+    "source": {
+      "asin": "B0F282459C",
+      "url": "https://www.amazon.com/dp/B0F282459C",
+      "rating": 4.8,
+      "ratingCount": 146
+    },
+    "subProducts": [
+      {
+        "sku": "B0F282459C-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61yKgEpK+OL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71t+QxR6ykL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71OW3d9C-YL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71KcaqGpGOL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71Zu4hzytCL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61H66vzukUL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/61A7XDIhN9L._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Bugs",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/61yKgEpK+OL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 31,
+            "price": 7.99
+          },
+          {
+            "size": "3T",
+            "qty": 9,
+            "price": 9.99
+          },
+          {
+            "size": "4T",
+            "qty": 12,
+            "price": 7.99
+          },
+          {
+            "size": "5T",
+            "qty": 15,
+            "price": 9.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 18,
+            "price": 9.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 21,
+            "price": 7.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0F282459C-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61r-+O9X2tL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Insect Graphic",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/61r-+O9X2tL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 11,
+            "price": 9.99
+          },
+          {
+            "size": "3T",
+            "qty": 14,
+            "price": 7.99
+          },
+          {
+            "size": "4T",
+            "qty": 17,
+            "price": 9.99
+          },
+          {
+            "size": "5T",
+            "qty": 20,
+            "price": 7.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 23,
+            "price": 7.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 26,
+            "price": 9.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0F282459C-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/6113BccDXbL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Mushroom",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/6113BccDXbL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 16,
+            "price": 9.99
+          },
+          {
+            "size": "3T",
+            "qty": 19,
+            "price": 9.99
+          },
+          {
+            "size": "4T",
+            "qty": 22,
+            "price": 9.99
+          },
+          {
+            "size": "5T",
+            "qty": 25,
+            "price": 9.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 28,
+            "price": 9.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 31,
+            "price": 9.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0F282459C-4",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61Wmi+5WscL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Wildflower",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/61Wmi+5WscL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 21,
+            "price": 8.99
+          },
+          {
+            "size": "3T",
+            "qty": 24,
+            "price": 7.99
+          },
+          {
+            "size": "4T",
+            "qty": 27,
+            "price": 9.99
+          },
+          {
+            "size": "5T",
+            "qty": 30,
+            "price": 7.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 8,
+            "price": 7.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 11,
+            "price": 7.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0F282459C-5",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/61MxTun4FtL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Retro Bugs",
+          "color": "#c9b8a8",
+          "image": "https://m.media-amazon.com/images/I/61MxTun4FtL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 26,
+            "price": 9.99
+          },
+          {
+            "size": "3T",
+            "qty": 29,
+            "price": 11.99
+          },
+          {
+            "size": "4T",
+            "qty": 32,
+            "price": 9.99
+          },
+          {
+            "size": "5T",
+            "qty": 10,
+            "price": 9.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 13,
+            "price": 7.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 16,
+            "price": 9.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  },
+  {
+    "name": "Toddler Football Game Day T-Shirt",
+    "slug": "toddler-football-game-day-t-shirt",
+    "brand": "CM C&M WODRO",
+    "description": "CM C&M WODRO Toddler Boys Girls Football Shirt Game Day T-Shirt Sport Tees",
+    "features": [],
+    "category": "c4",
+    "subCategory": null,
+    "details": [
+      {
+        "name": "Brand",
+        "value": "CM C&M WODRO"
+      },
+      {
+        "name": "Gender",
+        "value": "Kids"
+      },
+      {
+        "name": "Fit Type",
+        "value": "Regular"
+      },
+      {
+        "name": "Sleeve Type",
+        "value": "Raglan Sleeve"
+      },
+      {
+        "name": "Pattern",
+        "value": "Graphic"
+      },
+      {
+        "name": "Apparel Closure Type",
+        "value": "Pull On"
+      },
+      {
+        "name": "Material",
+        "value": "65% Cotton blend"
+      },
+      {
+        "name": "Fabric Stretchability",
+        "value": "Non-stretchable"
+      },
+      {
+        "name": "Apparel Fabric Stretch",
+        "value": "Low Stretch"
+      }
+    ],
+    "source": {
+      "asin": "B0HNP3MC5D",
+      "url": "https://www.amazon.com/dp/B0HNP3MC5D",
+      "rating": 5,
+      "ratingCount": 8
+    },
+    "subProducts": [
+      {
+        "sku": "B0HNP3MC5D-1",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71QGp12r6wL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81xpGHcBaPL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71NwXylEP3L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71CD4Xy4t2L._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/71M9a46vIyL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81maVGTPOcL._SL1000_.jpg"
+          },
+          {
+            "url": "https://m.media-amazon.com/images/I/81nTHNC+2IL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "White",
+          "color": "#f5f5f5",
+          "image": "https://m.media-amazon.com/images/I/71QGp12r6wL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 13,
+            "price": 12.97
+          },
+          {
+            "size": "3T",
+            "qty": 16,
+            "price": 12.97
+          },
+          {
+            "size": "4T",
+            "qty": 19,
+            "price": 12.97
+          },
+          {
+            "size": "5T",
+            "qty": 22,
+            "price": 12.97
+          },
+          {
+            "size": "6 Years",
+            "qty": 25,
+            "price": 12.97
+          },
+          {
+            "size": "7 Years",
+            "qty": 28,
+            "price": 12.97
+          }
+        ],
+        "discount": 23,
+        "sold": 0
+      },
+      {
+        "sku": "B0HNP3MC5D-2",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71WOLqKpmVL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Green",
+          "color": "#5b8a5a",
+          "image": "https://m.media-amazon.com/images/I/71WOLqKpmVL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 18,
+            "price": 9.99
+          },
+          {
+            "size": "3T",
+            "qty": 21,
+            "price": 9.99
+          },
+          {
+            "size": "4T",
+            "qty": 24,
+            "price": 9.99
+          },
+          {
+            "size": "5T",
+            "qty": 27,
+            "price": 9.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 30,
+            "price": 9.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 8,
+            "price": 12.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      },
+      {
+        "sku": "B0HNP3MC5D-3",
+        "images": [
+          {
+            "url": "https://m.media-amazon.com/images/I/71F++Gbd8xL._SL1000_.jpg"
+          }
+        ],
+        "color": {
+          "name": "Black",
+          "color": "#111111",
+          "image": "https://m.media-amazon.com/images/I/71F++Gbd8xL._SL1000_.jpg"
+        },
+        "sizes": [
+          {
+            "size": "2T",
+            "qty": 23,
+            "price": 9.99
+          },
+          {
+            "size": "3T",
+            "qty": 26,
+            "price": 12.99
+          },
+          {
+            "size": "4T",
+            "qty": 29,
+            "price": 9.99
+          },
+          {
+            "size": "5T",
+            "qty": 32,
+            "price": 9.99
+          },
+          {
+            "size": "6 Years",
+            "qty": 10,
+            "price": 9.99
+          },
+          {
+            "size": "7 Years",
+            "qty": 13,
+            "price": 9.99
+          }
+        ],
+        "discount": 0,
+        "sold": 0
+      }
+    ]
+  }
+]
