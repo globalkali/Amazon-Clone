@@ -1,12 +1,7 @@
 
-# Full Amazon Clone
+# Amazon Clone
 
 This project is a shopping website that looks like Amazon website
-
-## Original Live Demo
-
-[Demo Link](https://amazone.vercel.app/) (original author's deployment)
-
 
 ## Technologies
 
@@ -23,7 +18,7 @@ This project is a shopping website that looks like Amazon website
 
 - Home Page with Swiper
 - Product Page includes Sizes, Colors...
-- Add Comment with images For Product
+- Product reviews with photos
 - Cart Page
 - Checkout Page with Coupon section
 - Order Page with Payment
@@ -32,7 +27,7 @@ This project is a shopping website that looks like Amazon website
 - Google / GitHub Authentication
 - Search Page
 - Browse Page (Filter By Category, Size, Color, ...)
-- Admin Dashboard (add prodcut, category, sub category,...)
+- Admin Dashboard (products, categories, sub-categories,...)
 
 ### Admin features added in this version
 - Admin area protected: page redirects plus an admin check on every admin API
@@ -44,18 +39,8 @@ This project is a shopping website that looks like Amazon website
  
 
 ## Screenshot
-#### Home
-![home](https://user-images.githubusercontent.com/35344951/236690271-6a352b0a-07c1-4c51-a62c-e3226065e4ec.jpg)
-#### Product Page
-![product-page](https://user-images.githubusercontent.com/35344951/236690275-031bb578-7bed-44a3-965f-7f48eb7707a5.jpg)
-#### Browse Page
-![browse](https://user-images.githubusercontent.com/35344951/236690335-7765e61b-2c8e-4b20-a58c-cd7e93955a9e.jpg)
-#### Cart Page
-![cart](https://user-images.githubusercontent.com/35344951/236690385-a5a45f7f-ec0c-42f5-a267-d9a442df2114.jpg)
-#### Checkout Page
-![checkout](https://user-images.githubusercontent.com/35344951/236690388-8b924c80-90d5-45c2-a6c4-27caef62af26.jpg)
-#### Admin Dashboard
-![create-product](https://user-images.githubusercontent.com/35344951/236690401-ad767762-380d-459b-adc1-18e1e031e512.jpg)
+
+![Home page](screenshots/home.jpg)
 
 ## How To Use
 
@@ -84,7 +69,6 @@ Open http://localhost:3100 with your browser to see the result.
     
 ## Author
 
-- [@no2ehi](https://www.github.com/no2ehi) - original project
 - [@globalkali](https://github.com/globalkali) - admin features, security fixes, tests
 
 
